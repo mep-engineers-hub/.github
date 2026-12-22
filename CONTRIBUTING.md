@@ -18,7 +18,9 @@ Thanks for helping. This file is the default for every repo in the organization 
 
 ## How changes land
 
-**Shared repos** (`.github`, `awesome-mep`): fork, change, open a pull request, fill in the checklist. One other member reviews; the maintainer merges. Nobody pushes directly to `main`.
+**Shared repos** (`.github`, `awesome-mep`): fork, change, open a pull request, fill in the checklist. The maintainer reviews and merges it. Nobody pushes directly to `main`.
+
+The organization has one maintainer for now, so pull requests and join requests are answered as time allows. If yours has had no reply for a while, add a short comment to it rather than opening a new one.
 
 **Member tool repos:** the member who created the repo is its owner (repo admin). The owner may edit directly. Everyone else proposes changes by pull request, and only the repo owner (or the org maintainer) approves and merges them. Every member can fork any repo.
 
